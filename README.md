@@ -14,7 +14,9 @@ To repo ma tylko gotowe pliki instalacyjne (bez kodu źródłowego). Pliki: zak�
 1. Otwórz plik `.dmg` i przeciągnij BauHub Work do folderu Aplikacje.
 2. Aplikacja nie ma jeszcze podpisu Apple, więc przy pierwszym otwarciu macOS napisze, że nie może sprawdzić
    dewelopera. Otwórz Ustawienia systemowe → Prywatność i ochrona, przewiń w dół i kliknij „Otwórz mimo to”.
-3. W biurze BauHub: Ustawienia → Połączenia → Komputery biura → „Połącz komputer”. Wpisz kod w aplikacji.
+3. macOS zapyta o dostęp do „BauHub Work Safe Storage” w pęku kluczy. Wpisz hasło do komputera i kliknij
+   „Zawsze pozwalaj”: tam aplikacja trzyma klucz do sejfu haseł.
+4. W biurze BauHub: Ustawienia → Połączenia → Komputery biura → „Połącz komputer”. Wpisz kod w aplikacji.
 
 **Windows**: wkrótce.
 
@@ -39,7 +41,8 @@ BauHub Work für den Computer: Die Bots aus dem KI-Büro von [BauHub](https://ba
 Browser und melden sich bei den Diensten an, die du freigibst. Passwörter bleiben im Tresor auf deinem Computer.
 
 **Mac**: `.dmg` öffnen und BauHub Work in „Programme“ ziehen. Die App ist noch nicht von Apple signiert: Beim ersten
-Öffnen unter Systemeinstellungen → Datenschutz & Sicherheit auf „Dennoch öffnen“ klicken. Danach im BauHub-Büro
+Öffnen unter Systemeinstellungen → Datenschutz & Sicherheit auf „Dennoch öffnen“ klicken. Beim Zugriff auf
+„BauHub Work Safe Storage“ im Schlüsselbund das Computer-Passwort eingeben und „Immer erlauben“ wählen. Danach im BauHub-Büro
 unter Ustawienia → Połączenia → Komputery biura auf „Połącz komputer“ klicken und den Code in der App eingeben.
 
 **Windows**: bald verfügbar. **Linux und Server 24/7**: AppImage, deb und `bauhub-work-server-<Version>.tar.gz`.
